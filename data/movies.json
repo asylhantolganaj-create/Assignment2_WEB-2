@@ -1,0 +1,7 @@
+[
+  { "id": "a1b2c3d4-0001-4a1b-8c2d-000000000001", "title": "Inception", "genre": "Sci-Fi", "year": 2010, "rating": 8.8, "createdAt": "2026-01-01T10:00:00.000Z", "updatedAt": "2026-01-01T10:00:00.000Z" },
+  { "id": "a1b2c3d4-0002-4a1b-8c2d-000000000002", "title": "The Godfather", "genre": "Crime", "year": 1972, "rating": 9.2, "createdAt": "2026-01-01T10:00:00.000Z", "updatedAt": "2026-01-01T10:00:00.000Z" },
+  { "id": "a1b2c3d4-0003-4a1b-8c2d-000000000003", "title": "Interstellar", "genre": "Sci-Fi", "year": 2014, "rating": 8.6, "createdAt": "2026-01-01T10:00:00.000Z", "updatedAt": "2026-01-01T10:00:00.000Z" },
+  { "id": "a1b2c3d4-0004-4a1b-8c2d-000000000004", "title": "Parasite", "genre": "Thriller", "year": 2019, "rating": 8.5, "createdAt": "2026-01-01T10:00:00.000Z", "updatedAt": "2026-01-01T10:00:00.000Z" },
+  { "id": "a1b2c3d4-0005-4a1b-8c2d-000000000005", "title": "The Dark Knight", "genre": "Action", "year": 2008, "rating": 9.0, "createdAt": "2026-01-01T10:00:00.000Z", "updatedAt": "2026-01-01T10:00:00.000Z" }
+]
